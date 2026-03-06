@@ -1,2 +1,3 @@
-Rep criado para armazenar as os dados bruto, códigos e gráficos gerados para a pesquisa. 
-Construição de DFs e análise de casos de violência contra mulheres no BR. Análise de filtro de localidade rural; e, recorte por idade e regiões.
+- Este é um dos primeiros projetos em que trabalhei como Ciêntista de Dados de forma autônoma. Também foi feita a Análise dos Dados porém se encontra apenas em material publicado.
+- Rep criado para armazenar as os dados bruto, códigos e gráficos gerados para a pesquisa. 
+- Construição de DFs e análise de casos de violência contra mulheres no BR. Análise de filtro de localidade rural; e, recorte por idade e regiões.
